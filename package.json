@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Forelius/fade-compendiums-tokens.git"
+    "url": "git+https://github.com/JustinFreitas/fade-compendiums-tokens-gygax75.git"
   },
   "keywords": [],
   "author": "forelius",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Forelius/fade-compendiums-tokens/issues"
+    "url": "https://github.com/JustinFreitas/fade-compendiums-tokens-gygax75/issues"
   },
-  "homepage": "https://github.com/Forelius/fade-compendiums-tokens#readme",
+  "homepage": "https://github.com/JustinFreitas/fade-compendiums-tokens-gygax75#readme",
   "dependencies": {}
 }
